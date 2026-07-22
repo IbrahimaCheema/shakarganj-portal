@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="12" fill="#E5191C"/>
+  <text x="100" y="88" font-family="'Inter', sans-serif" font-weight="600" font-size="28" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">shakarganj</text>
+  <line x1="30" y1="110" x2="170" y2="110" stroke="#FFFFFF" stroke-width="2" opacity="0.8"/>
+  <text x="100" y="142" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">FOOD PRODUCTS</text>
+</svg>

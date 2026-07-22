@@ -1,0 +1,5 @@
+# Node modules & scratch scripts
+node_modules/
+*.py
+*.zip
+.DS_Store
